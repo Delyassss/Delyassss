@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="168" viewBox="0 0 760 168" role="img" aria-labelledby="title desc">
+  <title id="title">Ilyass Dabounou</title>
+  <desc id="desc">A warm notebook page with a ginger cat asleep beside a terminal.</desc>
+
+  <rect x=".5" y=".5" width="759" height="167" rx="12" fill="#faf7ef" stroke="#cfc4b5"/>
+  <path d="M24 1v166m10-166v166" stroke="#e3d4c4"/>
+  <path d="M473 28v112" stroke="#e3d4c4" stroke-dasharray="2 5"/>
+  <path d="M500 130h226m-226 12h226" stroke="#dfd2c2"/>
+
+  <text x="60" y="99" fill="#301f18" font-family="'Trebuchet MS', system-ui, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.7">Ilyass Dabounou</text>
+
+  <g transform="translate(603 34)">
+    <rect x="0" y="0" width="114" height="88" rx="8" fill="#301f18" stroke="#a06c50" stroke-width="1.4"/>
+    <path d="M1 21h112" stroke="#614536"/>
+    <circle cx="12.5" cy="11" r="2" fill="#efb38b"/>
+    <circle cx="21" cy="11" r="2" fill="#a06c50"/>
+    <path d="m18 38 11 8-11 8m18 1h12" fill="none" stroke="#efb38b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M19 66h24m7 0h11" stroke="#866353" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(495 31) scale(1.15)" stroke="#653b2c" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="67" cy="82" rx="52" ry="7" fill="#a06c50" fill-opacity=".17" stroke="none"/>
+    <path d="M34 67c0-16 15-28 33-26 18 1 32 14 30 26-1 11-13 15-31 15-20 0-32-5-32-15Z" fill="#c57b56" stroke-width="1.6"/>
+    <path d="M65 44q6 3 6 11m4-9q5 3 5 9" fill="none" opacity=".55" stroke-width="2.3"/>
+    <path d="m38 61-2-10c0-2 2-3 4-1l9 6q5-1 9 1l9-6c2-1 3 0 3 2l-2 11c4 9-5 16-16 16-12 0-21-10-14-19Z" fill="#dc956e" stroke-width="1.6"/>
+    <path d="M42 66q3 3 6 0m8 1q3 3 6 0" fill="none" stroke-width="1.5"/>
+    <path d="M50 71q3-2 6 0l-3 3Z" fill="#653b2c" stroke="none"/>
+    <path d="M92 64c4-1 6 3 4 7-5 13-31 16-44 8-3-2-1-6 3-5 13 4 29 2 34-8Z" fill="#ab6242" stroke-width="1.6"/>
+  </g>
+</svg>
