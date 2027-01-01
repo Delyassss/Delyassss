@@ -19,7 +19,7 @@
       .cat-tail { transform-origin:86px 59px;animation:flick 11s ease-in-out infinite; }
       @keyframes breathe { 0%,100% { transform:scaleY(1) } 50% { transform:scaleY(1.09) } }
       @keyframes blink { 0%,89%,95%,100% { transform:scaleY(1) } 92% { transform:scaleY(.13) } }
-      @keyframes flick { 0%,85%,100% { transform:rotate(0deg) } 91% { transform:rotate(-9deg) } 96% { transform:rotate(5deg) } }
+      @keyframes flick { 0%,85%,100% { transform:rotate(0deg) } 91% { transform:rotate(-14deg) } 96% { transform:rotate(6deg) } }
     }
   </style>
 

@@ -3,10 +3,18 @@
   <desc id="desc">A warm notebook page with a ginger cat asleep beside a terminal.</desc>
 
   <style>
+    .sleep-mark { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
       .sleeper { transform-origin: 64px 80px; animation: breathe 4.2s ease-in-out infinite; }
       .prompt-cursor { animation: pulse 3.4s ease-in-out infinite; }
-      @keyframes breathe { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(1.065) } }
+      .sleep-mark { animation: doze 6.4s ease-in-out infinite; }
+      .sleep-mark + .sleep-mark { animation-delay: .65s; }
+      @keyframes breathe { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(1.09) } }
+      @keyframes doze {
+        0%, 28%, 100% { opacity: 0; transform: translate(0, 4px); }
+        45% { opacity: .78; }
+        72%, 99% { opacity: 0; transform: translate(-7px, -13px); }
+      }
       @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .45 } }
     }
   </style>
@@ -26,6 +34,11 @@
     <path d="m18 38 11 8-11 8" fill="none" stroke="#efb38b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
     <path class="prompt-cursor" d="M36 55h12" fill="none" stroke="#efb38b" stroke-width="2.7" stroke-linecap="round"/>
     <path d="M19 66h24m7 0h11" stroke="#866353" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g aria-hidden="true" font-family="monospace" font-weight="700" fill="#8b4126">
+    <text class="sleep-mark" x="548" y="78" font-size="17">z</text>
+    <text class="sleep-mark" x="537" y="63" font-size="12">z</text>
   </g>
 
   <g transform="translate(495 31) scale(1.15)" stroke="#653b2c" stroke-linecap="round" stroke-linejoin="round">
