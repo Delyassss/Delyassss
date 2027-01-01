@@ -1,0 +1,60 @@
+name: Profile activity
+
+on:
+  schedule:
+    - cron: '47 4 * * *'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Generate a preview with the default token
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_profile.py data
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: profile-data-preview
+          path: |
+            README.md
+            assets/activity-instrument.svg
+          if-no-files-found: error
+          retention-days: 5
+
+  publish:
+    if: github.event_name != 'pull_request' && github.repository == 'Delyassss/Delyassss' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    concurrency:
+      group: profile-readme-main
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: main
+      - name: Refresh the calendar and README
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_profile.py data
+      - name: Commit the generated files if they changed
+        run: |
+          git add -- README.md assets/activity-instrument.svg
+          if git diff --cached --quiet; then
+            echo 'The README and activity card are already current.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile activity and workbench updates'
+          git push origin HEAD:main
