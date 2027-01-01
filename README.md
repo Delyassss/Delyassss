@@ -2,7 +2,7 @@
 
 I’m a software engineering student at 1337 Khouribga (42 Network). I work on backend services, systems programming, and Docker deployments.
 
-[**Portfolio and live demos**](https://delyassss.github.io/portfolio/) · [CV (PDF)](https://delyassss.github.io/portfolio/assets/Ilyass_Dabounou_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ilyass-dabounou)
+[**Portfolio and live demos**](https://delyassss.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ilyass-dabounou)
 
 ## From my workbench
 
@@ -12,7 +12,7 @@ I’m a software engineering student at 1337 Khouribga (42 Network). I work on b
 
 I’m currently building [Mini Exchange](https://delyassss.github.io/portfolio/#project-mini-exchange), a C++ order book and matching engine.
 
-[![Activity notebook. Twelve weeks of contribution activity. Open the interactive GitHub calendar.](assets/activity-notebook.svg)](https://github.com/Delyassss?tab=overview#js-contribution-activity-description)
+[![Activity notebook. 517 contributions across 191 active days, Jan 02, 2026 – Jan 01, 2027. Open the interactive GitHub calendar.](assets/activity-notebook.svg)](https://github.com/Delyassss?tab=overview#js-contribution-activity-description)
 
 <details>
 <summary>Wake the cat</summary>
