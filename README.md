@@ -12,6 +12,8 @@ I’m a software engineering student at 1337 Khouribga (42 Network). I work on b
 
 I’m currently building [Mini Exchange](https://delyassss.github.io/portfolio/#project-mini-exchange), a C++ order book and matching engine.
 
+[![Activity notebook. Twelve weeks of contribution activity. Open the interactive GitHub calendar.](assets/activity-notebook.svg)](https://github.com/Delyassss?tab=overview#js-contribution-activity-description)
+
 <details>
 <summary>Wake the cat</summary>
 
