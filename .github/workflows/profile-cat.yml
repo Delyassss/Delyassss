@@ -1,0 +1,64 @@
+name: Profile cat
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      pose:
+        description: Cat pose for this run
+        type: choice
+        options: [auto, awake, asleep]
+        default: auto
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Verify both poses and an unchanged repeat
+        run: |
+          python3 scripts/update_profile.py cat --pose awake
+          cmp assets/cat/awake.svg assets/workbench-cat.svg
+          before=$(stat --format=%y assets/workbench-cat.svg)
+          python3 scripts/update_profile.py cat --pose awake
+          test "$before" = "$(stat --format=%y assets/workbench-cat.svg)"
+          python3 scripts/update_profile.py cat --pose asleep
+          cmp assets/cat/asleep.svg assets/workbench-cat.svg
+          python3 scripts/update_profile.py cat
+
+  publish:
+    if: github.event_name != 'pull_request' && github.repository == 'Delyassss/Delyassss' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    concurrency:
+      group: profile-readme-main
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: main
+      - name: Select the cat pose
+        env:
+          PROFILE_CAT_POSE: ${{ inputs.pose || 'auto' }}
+        run: python3 scripts/update_profile.py cat
+      - name: Commit the banner if it changed
+        run: |
+          git add -- assets/workbench-cat.svg
+          if git diff --cached --quiet; then
+            echo 'The banner already shows this pose.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update the profile cat pose'
+          git push origin HEAD:main

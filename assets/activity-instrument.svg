@@ -32,6 +32,7 @@
   <text x="718" y="44" text-anchor="end" class="mono" font-size="20" fill="#5d5046">@Delyassss</text>
 
   <g fill="#8b4126" aria-hidden="true">
+    <!-- count:start -->
     <rect x="42" y="80" width="10" height="10" rx="1"/>
     <rect x="53" y="80" width="10" height="10" rx="1"/>
     <rect x="64" y="80" width="10" height="10" rx="1"/>
@@ -70,11 +71,12 @@
     <rect x="185" y="124" width="10" height="10" rx="1"/>
     <rect x="185" y="135" width="10" height="10" rx="1"/>
     <rect x="185" y="146" width="10" height="10" rx="1"/>
+    <!-- count:end -->
   </g>
   <text x="42" y="175" class="body" font-size="23" font-weight="600" fill="#301f18">Contributions</text>
-  <text x="395" y="127" class="mono" font-size="39" font-weight="700" fill="#301f18">191</text>
+  <text id="active-days" x="395" y="127" class="mono" font-size="39" font-weight="700" fill="#301f18">191</text>
   <text x="395" y="156" class="body" font-size="19" fill="#5d5046">Active days</text>
-  <text x="540" y="127" class="mono" font-size="39" font-weight="700" fill="#301f18">26</text>
+  <text id="best-streak" x="540" y="127" class="mono" font-size="39" font-weight="700" fill="#301f18">26</text>
   <text x="540" y="156" class="body" font-size="19" fill="#5d5046">Best streak</text>
 
   <ellipse cx="677" cy="148" rx="37" ry="5" fill="#a06c50" fill-opacity=".18"/>
@@ -100,12 +102,15 @@
   </g>
 
   <g class="mono" font-size="17" fill="#5d5046" aria-hidden="true">
+    <!-- months:start -->
     <text x="42.0" y="221">Jan</text>
     <text x="208.4" y="221">Apr</text>
     <text x="374.8" y="221">Jul</text>
     <text x="541.2" y="221">Oct</text>
+    <!-- months:end -->
   </g>
   <g aria-hidden="true">
+    <!-- days:start -->
     <rect x="42.0" y="292" width="9" height="9" rx="1.5" fill="#efe5d6"><title>2026-01-02: 0 contributions</title></rect>
     <rect x="42.0" y="304" width="9" height="9" rx="1.5" fill="#efe5d6"><title>2026-01-03: 0 contributions</title></rect>
     <rect x="54.8" y="232" width="9" height="9" rx="1.5" fill="#efe5d6"><title>2026-01-04: 0 contributions</title></rect>
@@ -471,8 +476,9 @@
     <rect x="707.6" y="268" width="9" height="9" rx="1.5" fill="#c8825d"><title>2026-12-30: 6 contributions</title></rect>
     <rect x="707.6" y="280" width="9" height="9" rx="1.5" fill="#e5bca2"><title>2026-12-31: 1 contribution</title></rect>
     <rect x="707.6" y="292" width="9" height="9" rx="1.5" fill="#c8825d"><title>2027-01-01: 6 contributions</title></rect>
+    <!-- days:end -->
   </g>
   <g aria-hidden="true"><rect x="44" y="332" width="11" height="11" rx="2" fill="#efe5d6"/><rect x="60" y="332" width="11" height="11" rx="2" fill="#e5bca2"/><rect x="76" y="332" width="11" height="11" rx="2" fill="#c8825d"/><rect x="92" y="332" width="11" height="11" rx="2" fill="#a45334"/><rect x="108" y="332" width="11" height="11" rx="2" fill="#73351f"/></g>
-  <text x="132" y="345" class="body" font-size="19" fill="#5d5046">Jan 02, 2026 – Jan 01, 2027</text>
+  <text id="period" x="132" y="345" class="body" font-size="19" fill="#5d5046">Jan 02, 2026 – Jan 01, 2027</text>
   <text x="718" y="345" text-anchor="end" class="body" font-size="22" font-weight="650" fill="#8b4126">Open calendar ↗</text>
 </svg>
