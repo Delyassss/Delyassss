@@ -22,6 +22,13 @@ Software engineering student at 1337 Khouribga (42 Network), working on backend 
 - [Server Health Monitor](https://github.com/Delyassss/Automated-Server-Health-Monitor): A dashboard and JSON API for host and container metrics, with Discord alerts.
 
 <!-- recent:start -->
+
+**Recently pushed**
+
+- [Inception](https://github.com/Delyassss/Inception)
+- [Hisabaty](https://github.com/Delyassss/Hisabaty)
+- [Private\_Paas](https://github.com/Delyassss/Private_Paas)
+
 <!-- recent:end -->
 
 <!-- now:start -->
