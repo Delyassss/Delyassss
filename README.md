@@ -12,8 +12,6 @@ Software engineering student at 1337 Khouribga (42 Network), working on backend 
 
 <img width="600" src="https://raw.githubusercontent.com/Delyassss/Delyassss/profile-media/space-shooter.gif" alt="Animated space shooter based on my public GitHub contribution calendar">
 
-<img width="360" src="https://raw.githubusercontent.com/Delyassss/Delyassss/profile-media/github-stats.svg" alt="Programming languages used across my public GitHub repositories">
-
 ## From my workbench
 
 - [Dockyard (42 Inception)](https://github.com/Delyassss/Inception): A Docker Compose stack for WordPress behind NGINX, with Redis caching and cAdvisor monitoring.

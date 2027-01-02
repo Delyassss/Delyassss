@@ -6,7 +6,7 @@ Open [Actions](https://github.com/Delyassss/Delyassss/actions), select the workf
 | --- | --- | --- |
 | Profile cat | Hourly at minute 17 | Selects a banner. The cat wakes at 07:00 and sleeps at 22:00 in Africa/Casablanca. For a manual run, choose **auto**, **awake**, or **asleep**. |
 | Profile activity | Daily at 04:47 UTC | Refreshes the 12-month contribution grid, three recently pushed public repos, and the Now line. |
-| Profile media | Daily at 05:11 UTC | Refreshes the row-strategy contribution GIF and Paper stats card on `profile-media`. |
+| Profile media | Daily at 05:11 UTC | Refreshes the row-strategy contribution GIF on `profile-media`. |
 
 New workflow files must be merged to the default branch before **Run workflow** is available. On a same-repository pull request, the read-only checks generate the files and allow manual reruns from the workflow run page. The publish jobs run on `main` after merge. They commit only file changes, using the default `GITHUB_TOKEN`.
 

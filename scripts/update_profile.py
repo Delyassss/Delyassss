@@ -315,8 +315,7 @@ def update_data(now, token):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task", choices=("cat", "data", "validate-svg"))
-    parser.add_argument("path", type=Path, nargs="?")
+    parser.add_argument("task", choices=("cat", "data"))
     parser.add_argument(
         "--pose", choices=("auto", "awake", "asleep"),
         default=os.getenv("PROFILE_CAT_POSE", "auto"),
@@ -326,13 +325,8 @@ def main():
         now = datetime.now(timezone.utc)
         if args.task == "cat":
             update_cat(now, args.pose)
-        elif args.task == "data":
-            update_data(now, os.getenv("GITHUB_TOKEN"))
         else:
-            if args.path is None:
-                parser.error("validate-svg requires a file path")
-            validate_svg(args.path.read_text(encoding="utf-8"))
-            print(f"Validated standalone SVG: {args.path.name}")
+            update_data(now, os.getenv("GITHUB_TOKEN"))
     except (OSError, ValueError, RuntimeError, KeyError, ElementTree.ParseError) as error:
         parser.exit(1, f"{error}\n")
 
