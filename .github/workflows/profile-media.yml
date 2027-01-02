@@ -37,27 +37,10 @@ jobs:
           no-commit: 'true'
       - name: Keep the GIF under 1 MB
         run: python3 scripts/limit_game_gif.py space-shooter.gif
-      - name: Generate the Paper stats card
-        uses: cicirello/user-statistician@36500351ea14b69e68217d4c89eb0f3f06680b17 # v1.26.3
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-        with:
-          image-file: github-stats.svg
-          include-title: 'false'
-          category-order: languages
-          max-languages: '4'
-          top-icon: none
-          border-radius: '12'
-          colors: '#faf7ef #cfc4b5 #8b4126 #301f18 #5d5046'
-          commit-and-push: 'false'
-      - name: Validate the standalone stats image
-        run: python3 scripts/update_profile.py validate-svg github-stats.svg
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: profile-media
-          path: |
-            space-shooter.gif
-            github-stats.svg
+          path: space-shooter.gif
           if-no-files-found: error
           retention-days: 5
 
@@ -88,11 +71,10 @@ jobs:
             git switch --orphan profile-media
           fi
           install -m 0644 "$RUNNER_TEMP/profile-media/space-shooter.gif" space-shooter.gif
-          install -m 0644 "$RUNNER_TEMP/profile-media/github-stats.svg" github-stats.svg
-          git add -- space-shooter.gif github-stats.svg
+          git add -- space-shooter.gif
           if git diff --cached --quiet; then
             echo 'The profile media is already current.'
             exit 0
           fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh the contribution game and stats card'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh the contribution game'
           git push origin HEAD:refs/heads/profile-media
