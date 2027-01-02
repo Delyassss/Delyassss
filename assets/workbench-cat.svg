@@ -1,20 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="168" viewBox="0 0 760 168" role="img" aria-labelledby="title desc">
   <title id="title">Ilyass Dabounou</title>
-  <desc id="desc">A warm notebook page with a ginger cat asleep beside a terminal.</desc>
+  <desc id="desc">A warm notebook page with a ginger cat awake beside a terminal.</desc>
 
   <style>
-    .sleep-mark { opacity: 0; }
+    .cat-fur,.cat-tail { fill:#c7815f;stroke:#f5dfc9;stroke-width:1.4;stroke-linejoin:round }
+    .cat-tail { fill:#ac633e }
+    .cat-bib,.cat-muzzle { fill:#f1cfab }
+    .cat-ears,.cat-pupils,.cat-nose { fill:#513427 }
+    .cat-ears { opacity:.54 }
+    .cat-eye-white { fill:#f3ddc6 }
+    .cat-line,.cat-stripes,.cat-whiskers { fill:none;stroke:#513427;stroke-width:1.35;stroke-linecap:round }
+    .cat-stripes { stroke-width:2.5;opacity:.36 }
+    .cat-whiskers { stroke-width:1;opacity:.65 }
     @media (prefers-reduced-motion: no-preference) {
-      .sleeper { transform-origin: 64px 80px; animation: breathe 4.2s ease-in-out infinite; }
+      .cat-breath { transform-origin:63px 85px; animation:breathe 3.8s ease-in-out infinite; }
+      .cat-blink { transform-box:fill-box;transform-origin:center;animation:blink 7s ease-in-out infinite; }
+      .cat-tail { transform-origin:86px 59px;animation:flick 11s ease-in-out infinite; }
+      @keyframes breathe { 0%,100% { transform:scaleY(1) } 50% { transform:scaleY(1.09) } }
+      @keyframes blink { 0%,89%,95%,100% { transform:scaleY(1) } 92% { transform:scaleY(.13) } }
+      @keyframes flick { 0%,85%,100% { transform:rotate(0deg) } 91% { transform:rotate(-14deg) } 96% { transform:rotate(6deg) } }
+    }
+    @media (prefers-reduced-motion: no-preference) {
       .prompt-cursor { animation: pulse 3.4s ease-in-out infinite; }
-      .sleep-mark { animation: doze 6.4s ease-in-out infinite; }
-      .sleep-mark + .sleep-mark { animation-delay: .65s; }
-      @keyframes breathe { 0%,100% { transform: scaleY(1) } 50% { transform: scaleY(1.09) } }
-      @keyframes doze {
-        0%, 28%, 100% { opacity: 0; transform: translate(0, 4px); }
-        45% { opacity: .78; }
-        72%, 99% { opacity: 0; transform: translate(-7px, -13px); }
-      }
       @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .45 } }
     }
   </style>
@@ -36,20 +43,25 @@
     <path d="M19 66h24m7 0h11" stroke="#866353" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <g aria-hidden="true" font-family="monospace" font-weight="700" fill="#8b4126">
-    <text class="sleep-mark" x="548" y="78" font-size="17">z</text>
-    <text class="sleep-mark" x="537" y="63" font-size="12">z</text>
-  </g>
-
-  <g transform="translate(495 31) scale(1.15)" stroke="#653b2c" stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="67" cy="82" rx="52" ry="7" fill="#a06c50" fill-opacity=".17" stroke="none"/>
-    <g class="sleeper">
-      <path d="M34 67c0-16 15-28 33-26 18 1 32 14 30 26-1 11-13 15-31 15-20 0-32-5-32-15Z" fill="#c57b56" stroke-width="1.6"/>
-      <path d="M65 44q6 3 6 11m4-9q5 3 5 9" fill="none" opacity=".55" stroke-width="2.3"/>
-      <path d="m38 61-2-10c0-2 2-3 4-1l9 6q5-1 9 1l9-6c2-1 3 0 3 2l-2 11c4 9-5 16-16 16-12 0-21-10-14-19Z" fill="#dc956e" stroke-width="1.6"/>
-      <path d="M42 66q3 3 6 0m8 1q3 3 6 0" fill="none" stroke-width="1.5"/>
-      <path d="M50 71q3-2 6 0l-3 3Z" fill="#653b2c" stroke="none"/>
-      <path d="M92 64c4-1 6 3 4 7-5 13-31 16-44 8-3-2-1-6 3-5 13 4 29 2 34-8Z" fill="#ab6242" stroke-width="1.6"/>
-    </g>
+  <g transform="translate(497 32) scale(1.055)" aria-hidden="true">
+    <ellipse cx="62" cy="85" rx="46" ry="6" fill="#a06c50" fill-opacity=".17"/>
+    <g class="cat-breath">
+            <path class="cat-tail" d="M84 57c12-5 20-17 18-30-1-4 4-6 6-2 7 16-4 33-20 39z"/>
+            <g class="cat-leg cat-leg-back"><path class="cat-fur" d="M78 59h9l-1 21h5q4 6-3 6H78z"/></g>
+            <g class="cat-leg cat-leg-front"><path class="cat-fur" d="M39 59h9l-1 21h4q4 6-3 6H39z"/></g>
+            <path class="cat-fur" d="M37 44c14-5 23-1 39 0 17 1 22 14 16 22-6 7-19 5-32 3l-20-2c-13-2-14-17-3-23z"/>
+            <path class="cat-stripes" d="m63 45 1 8m7-8 1 8m7-7 1 7"/>
+            <g class="cat-leg cat-leg-near-back"><path class="cat-fur" d="M75 64h9l-4 16h5q4 6-3 6H73z"/></g>
+            <g class="cat-leg cat-leg-near-front"><path class="cat-fur" d="M33 61h9l-3 19h5q4 6-3 6H31z"/></g>
+            <path class="cat-fur" d="m23 28-1-12q0-4 4-1l10 8q7-2 13 1l10-9q4-3 4 1l-1 14c5 5 5 13 1 19-4 7-13 10-24 8-15-2-23-14-16-29z"/>
+            <path class="cat-ears" d="m26 20 2 9 5-4zm32 1-6 5 6 4z"/>
+            <path class="cat-stripes" d="m38 25 1 6m7-6-1 6"/>
+            <path class="cat-muzzle" d="M22 43c4-4 12-2 14 3 2 7-12 8-15 2z"/>
+            <g class="cat-blink"><ellipse class="cat-eye-white" cx="33" cy="37" rx="3.5" ry="3"/>
+            <ellipse class="cat-pupils" cx="32" cy="37" rx="1.6" ry="2.5"/></g>
+            <path class="cat-nose" d="m20 43 5 1-3 3z"/>
+            <path class="cat-line" d="M23 48q4 3 6-1"/>
+            <path class="cat-whiskers" d="m27 47-12-1m12 4-11 2"/>
+          </g>
   </g>
 </svg>
